@@ -3,7 +3,7 @@
   "name": "Live Channels",
   "owner": "Ahammad Ali",
   "channels_amount": 49,
-  "last_update": "2026-12-09",
+  "last_update": "2026-12-10",
   "response": [
     {
       "id": 1,
@@ -274,21 +274,21 @@
     {
       "id": 39,
       "name": "Sony Sports TEN 1",
-      "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1796766312906.png",
+      "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1796852715093.png",
       "stream_url": "https://owrcovcrpy.gpcdn.net/bpk-tv/1719/output/index.m3u8",
       "cookie": "Edge-Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9vd3Jjb3ZjcnB5LmdwY2RuLm5ldC9icGstdHYvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiRWRnZVRpbWUiOjE3ODgyNTMyMzd9fX1dfQ;Edge-Signature=V3G6GBiA2N6wlM8aLqfdsv1kOW8Z1pxEZgL9GwEuiIs"
     },
     {
       "id": 40,
       "name": "Sony Sports TEN 2",
-      "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1796766314240.png",
+      "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1796852711772.png",
       "stream_url": "https://owrcovcrpy.gpcdn.net/bpk-tv/1726/output/index.m3u8",
       "cookie": "Edge-Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9vd3Jjb3ZjcnB5LmdwY2RuLm5ldC9icGstdHYvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiRWRnZVRpbWUiOjE3ODgyNTMyMzd9fX1dfQ;Edge-Signature=V3G6GBiA2N6wlM8aLqfdsv1kOW8Z1pxEZgL9GwEuiIs"
     },
     {
       "id": 41,
       "name": "Sony Sports TEN 5",
-      "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1796766313043.png",
+      "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1796852710642.png",
       "stream_url": "https://owrcovcrpy.gpcdn.net/bpk-tv/1717/output/index.m3u8",
       "cookie": "Edge-Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9vd3Jjb3ZjcnB5LmdwY2RuLm5ldC9icGstdHYvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiRWRnZVRpbWUiOjE3ODgyNTMyMzd9fX1dfQ;Edge-Signature=V3G6GBiA2N6wlM8aLqfdsv1kOW8Z1pxEZgL9GwEuiIs"
     },
